@@ -1,11 +1,13 @@
 # Spooky Utilities · SpookyQubits
 
-A separate collection of visual learning utilities alongside [Ghosts and Gates](https://spookyqubits.github.io/Ghosts_and_Gates/) and [Spooky Signals](https://spookyqubits.github.io/SpookySignals/).
+Spooky Utilities offers interactive browser tools for learning qubit states, quantum gates, and complex numbers.
+
+[Open Spooky Utilities](https://spookyqubits.github.io/Spooky-Utilities/) · [Explore Ghosts and Gates](https://spookyqubits.com/ghosts-and-gates.html) · [Find SpookyQubits classroom resources](https://spookyqubits.com/educators.html)
 
 ## Utilities
 
-- **Bloch Sphere** — `games/bloch-sphere/`: compare one, two, or three independent one-qubit preparations under X, Y, Z, H, S, and T. Includes camera dragging, a progress scrubber, and measurement probabilities. Previously previewed with the working name “Block Sphere.”
-- **Ghost Numbers** — `games/ghost-numbers/`: learn complex-number coordinates, addition, rotation, and scaling through six missions and Free Play. Includes a draggable 3D presentation of the plane and a square-on Flat View.
+- [Explore Bloch Sphere](https://spookyqubits.github.io/Spooky-Utilities/games/bloch-sphere/) to compare one, two, or three independent one-qubit preparations under X, Y, Z, H, S, and T. Includes camera dragging, a progress scrubber, and measurement probabilities. Previously previewed with the working name “Block Sphere.”
+- [Play Ghost Numbers](https://spookyqubits.github.io/Spooky-Utilities/games/ghost-numbers/) to learn complex-number coordinates, addition, rotation, and scaling through six missions and Free Play. Includes a draggable 3D presentation of the plane and a square-on Flat View.
 
 Both are playable previews, designed for phones and usable on larger screens. Multiple Bloch-sphere ghosts represent independent preparations, not an entangled register. Complex-plane points represent numbers, not complete qubit states. Animation paths are teaching representations, not physical trajectories. Learning gains have not been evaluated.
 
